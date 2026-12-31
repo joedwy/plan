@@ -1,0 +1,7 @@
+/*
+  Access-Control-Allow-Origin: *
+  X-Robots-Tag: noindex
+/latest.json
+  Cache-Control: no-cache
+/sw.js
+  Cache-Control: no-cache

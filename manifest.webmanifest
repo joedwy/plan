@@ -1,0 +1,8 @@
+{
+  "name": "Plan", "short_name": "Plan", "start_url": "./", "scope": "./", "display": "standalone",
+  "background_color": "#f7f8f5", "theme_color": "#1f4d3a",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
